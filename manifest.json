@@ -1,0 +1,13 @@
+{
+  "name": "네비게이토 암송구절",
+  "short_name": "암송구절",
+  "description": "Navigators Topical Memory System 60구절 플래시카드 (NIV)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f2ec",
+  "theme_color": "#2b4c7e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
